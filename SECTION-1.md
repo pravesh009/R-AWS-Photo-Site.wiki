@@ -4,7 +4,7 @@ EC2 instance link for Endpoint #1 –  [http://52.52.60.103:3000/user/index](htt
 
 EC2 instance link for Endpoint #2 –  [http://52.52.60.103:3000/photo/index/1](http://52.52.60.103:3000/photo/index/1)
 
-## SECTION 1. Intro and Purpose
+## SECTION 1. Introduction and Purpose
 ### •	Describe your Project
 This document describes a small photo website built with Ruby on Rails (RoR) and the Sqlite3 database.
 
