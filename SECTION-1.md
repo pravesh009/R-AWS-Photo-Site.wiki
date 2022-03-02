@@ -50,13 +50,13 @@ Create a Dockerfile using the following commands:
 
 **Now build the image using the following command in our terminal :**
 
-**docker build -t pravesh009/photosite-app -f DockerContainer/Dockerfile .**
+**docker build -t trex009/railsawsproject:photositeapp -f DockerContainer/Dockerfile .**
 
 **In the terminal, use the following commands to launch a container from the newly built image:**
 
-**docker run -p 3000:3000 pravesh009/photosite-app**
+**docker run -p 3000:3000 trex009/railsawsproject:photositeapp**
 
-Using the "pravesh009/photosite-app" image you prepared in Step #2, run the command above to build a docker container. Docker daemon is told to operate this container in "daemon mode" using the "-d" flag.
+Using the "trex009/railsawsproject:photositeapp" image you prepared in Step #2, run the command above to build a docker container. Docker daemon is told to operate this container in "daemon mode" using the "-d" flag.
 To learn about all of the commands that Docker supports, refer to the [Official Docker Documentation](https://docs.docker.com/engine/reference/commandline/docker/).
 
 **Publishing the Docker Image**
@@ -68,7 +68,7 @@ We run the following in the command line
 This will prompt you to enter your Docker Hub username and then password so that you.
 Next we push our Docker image to the registry with the following
 
-**docker push pravesh009/photosite-app**
+**docker push trex009/railsawsproject:photositeapp**
 
 Now this image is available via the internet so we will be able to pull it on our EC2 instance.
 [Here](https://reflectoring.io/aws-deploy-docker-image-via-web-console/) is the tutorial that we followed to create the Dockerfile and publish it.
