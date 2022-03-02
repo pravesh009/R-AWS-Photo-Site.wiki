@@ -1,6 +1,23 @@
 ## SECTION 2. Demonstration of Application working
 
-### •	SHOW A SEPERATE SCREEN SHOT FOR each new screen a user sees in using your application on the EC2 deployment featuring YOUR personal Docker Container in YOUR AWS account (not a group mates) --everything is individual work except figuring out how to make a container (you make your own do not share a container)
+### •	PhotoSite application screenshots on the EC2 instance
+
+Our application displays 2 screens -
+
+1. User List
+2. Individual user page showcasing the date and time of photo creation and comments if any on the picture.
+
+Following is the application home page displaying the list of available users.
+
+![image](https://user-images.githubusercontent.com/89222659/156341641-79447c5d-b7f4-467b-b87f-d6a9ce850d1b.png)
+
+On clicking on Name(First or Last Name) we navigate to the user's page, which displays all the corresponding photos posted along with date and comments.
+
+![image](https://user-images.githubusercontent.com/89222659/156341670-ab3bb55a-d6d7-4639-a961-ff57ccb3e6b7.png)
+
+
+
+
 
 ### •	Usage inside the Amazon AWS console
 
