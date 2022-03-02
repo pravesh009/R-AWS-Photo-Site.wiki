@@ -20,8 +20,7 @@ Users, Photos, and Comments are the three things that make up our database. The 
 The website has two unique URIs. One is the **user/index**, which lists all of the database's users. The other is **photo/index/:id**, where the id argument is the User Id, and it displays all of the Photos linked with that User Id, as well as all of the comments for that photo, along with the author of each comment.
 
 ### •	URL to YouTube Video (that features going over how you created your EC2 configured instance) - 
-https://youtu.be/wVLcrU8cJ5w
-
+https://www.youtube.com/watch?v=KJZjCBfbe1c
 ### •	Discuss how your group discovered how to create a Docker Container and show how it was made
 
 We began by reading all of the commands that are used to create, show, and run the image. Then, in the Docker Hub, we created an ID. Following that, we went over how to install Docker on both a local and AWS EC2 server. We also talked about the challenges we can face when dealing with dockers.
