@@ -1,4 +1,4 @@
-## SECTION 6. Special ISSUE 2 - https://github.com/rinypanoop/PhotoSite/wiki/Special-Issue-2
+## SECTION 6. Special ISSUE 2
 
 ### •	What happens when you reboot an instance and what can you do?
 Solution –
