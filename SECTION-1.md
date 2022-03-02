@@ -21,6 +21,7 @@ The website has two unique URIs. One is the **user/index**, which lists all of t
 
 ### •	URL to YouTube Video (that features going over how you created your EC2 configured instance) - 
 https://www.youtube.com/watch?v=KJZjCBfbe1c
+
 ### •	Discuss how your group discovered how to create a Docker Container and show how it was made
 
 We began by reading all of the commands that are used to create, show, and run the image. Then, in the Docker Hub, we created an ID. Following that, we went over how to install Docker on both a local and AWS EC2 server. We also talked about the challenges we can face when dealing with dockers.
